@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wyjdź za mnie ok?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/serduszko.ico">
+
+</head>
+<body>
+    <figure>
+            <img id="obrazek1" src="assets/uszkaaa.png" alt="">
+            <figcaption id="tekst1">My przygryzający sobie nawzajem uszka😚😚😚</figcaption>
+    </figure>
+    
+    <main>
+        <header>
+            
+            <h1>Czy zostaniesz moją walentynką?</h1>
+            <h2>(Muzyczka dla klimatu)</h2>
+            <audio controls id="muzyka">
+                <source src="assets/George Michael - Careless Whisper (Official Video).mp3" type="audio/mpeg">
+
+                </audio>
+        </header>
+        <div class="container">
+
+            
+            <div class="buttons">
+
+
+                <button id="przycisk_tak">
+
+                    <span>Tak!😁</span>
+
+                </button>   
+
+
+                <button id="przycisk_nie">
+
+                    <span>Nie.😟</span>
+
+                </button>
+
+                
+            </div>
+    
+        <div class="popup" id="popup-tak">
+            <div class="popup_content">
+                <span class="yes_content">YAAAAY😘😘😘</span>
+                <br>
+                <span class="yes_content">My 14 lutego?</span>
+                <img class="taniec" src="assets/bu.gif" alt="xd">
+                <span class="yes_content">Odpisz to pilne!</span>
+            </div>
+
+        </div>
+
+        <div class="popup" id="popup-nie">
+            <div class="popup_content">
+                <span class="yes_content">Ja teraz:</span>
+                <img class="taniec" src="assets/dawid-jasper-sad.gif" alt="xd">
+                <span class="yes_content">😭😭😭😭</span>
+            </div>
+
+        </div>
+        </div>
+
+
+
+
+    </main>
+    <figure>
+            <img id="obrazek2" src="assets/kotyyy.png" alt="">
+            
+    </figure>
+    <script>
+
+        const btnYes = document.getElementById("przycisk_tak");
+        const btnNo = document.getElementById("przycisk_nie");
+
+        const popupTak = document.getElementById("popup-tak");
+        const popupNie = document.getElementById("popup-nie");
+
+        btnYes.addEventListener("click", () => {
+            popupTak.classList.add("show");
+        });
+
+        btnNo.addEventListener("click", () => {
+            popupNie.classList.add("show");
+        });
+
+        popupTak.addEventListener("click", () => {
+            popupTak.classList.remove("show");
+        });
+
+        popupNie.addEventListener("click", () => {
+            popupNie.classList.remove("show");
+        });
+    </script>
+</body>
+</html>
